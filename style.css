@@ -1,0 +1,124 @@
+/* NAVIGASI */
+nav ul {
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  list-style:none;
+  padding:20px 0;
+  background:#f5f5f5;
+  margin:0;
+}
+
+nav ul li a {
+  text-decoration:none;
+  color:#333;
+  font-weight:bold;
+  padding:8px 16px;
+  border-radius:5px;
+  transition:0.3s;
+}
+
+nav ul li a:hover {
+  background:#25D366;
+  color:white;
+}
+
+/* SECTION */
+.section {
+  max-width:800px;
+  margin:40px auto;
+  padding:40px 20px;
+  text-align:center;
+}
+
+/* HEADINGS */
+.section h1, .section h2 {
+  margin-bottom:20px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* PARAGRAF */
+.section p {
+  line-height:1.6;
+  font-size:16px;
+}
+
+/* MENU */
+.menu-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 20px;
+  border-bottom:1px solid #2a1a12;
+}
+
+.menu-item span{
+  color:#f0c27b;
+  font-weight:bold;
+}
+
+/* MAP */
+.map-box{
+  margin-top:25px;
+  display:flex;
+  justify-content:center;
+}
+
+.map-box iframe{
+  width:90%;
+  max-width:600px;
+  height:300px;
+  border-radius:15px;
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+/* WHATSAPP BUTTON */
+.wa-btn{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#37ca6d;
+  color:white;
+  padding:12px 20px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 0 15px rgba(0,0,0,0.4);
+  transition:0.3s;
+  z-index:999;
+}
+
+.wa-btn:hover{
+  transform:scale(1.05);
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f5f5f5, #e0dcd3); /* gradient lembut */
+  color: #333;
+}
+/* Background full coklat untuk semua section */
+#home {
+  background: #6f4e37;  /* coklat kopi gelap */
+  color: #fff;           /* teks putih biar terbaca */
+  padding: 60px 20px;
+}
+
+#about {
+  background: #8b5e3c;  /* coklat medium */
+  color: #fff;
+  padding: 60px 20px;
+}
+
+#menu {
+  background: #a67853;  /* coklat hangat terang */
+  color: #fff;
+  padding: 60px 20px;
+}
+
+#contact {
+  background: #c69c6d;  /* coklat soft */
+  color: #fff;
+  padding: 60px 20px;
+}

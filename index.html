@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warkop Pojok Tanete</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGASI -->
+  <nav>
+    <ul>
+      <li><a href="#" onclick="showSection('home')">Home</a></li>
+      <li><a href="#" onclick="showSection('about')">Tentang</a></li>
+      <li><a href="#" onclick="showSection('menu')">Menu</a></li>
+      <li><a href="#" onclick="showSection('contact')">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="section">
+    <h1>Selamat Datang di Warkop Pojok Tanete</h1>
+    <p>Kopi enak, harga ramah, suasana nyaman!</p>
+  </section>
+
+  <!-- TENTANG -->
+  <section id="about" class="section" style="display:none;">
+    <h2>Tentang Kami</h2>
+    <p>Warkop Pojok Tanete, berlokasi di Bulukumpa, Sulawesi Selatan – Kab. Bulukumba. Kami menyediakan kopi, teh, dan menu ringan untuk menemani harimu.</p>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="section" style="display:none;">
+    <h2>Menu</h2>
+    <div class="menu-box">
+      <div class="menu-item">☕ Kopi Hitam <span>Rp5.000</span></div>
+      <div class="menu-item">☕ Kopi Susu <span>Rp6.000</span></div>
+      <div class="menu-item">🍵 Teh Susu <span>Rp5.000</span></div>
+      <div class="menu-item">🥛 Susu Putih <span>Rp5.000</span></div>
+      <div class="menu-item">🍜 Indomie <span>Rp7.000</span></div>
+      <div class="menu-item">🍜 Indomie Telur <span>Rp9.000</span></div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="contact" class="section" style="display:none;">
+    <h2>Kontak & Lokasi</h2>
+    <p>📍 Lokasi: Bulukumpa, Sulawesi Selatan – Kab. Bulukumba</p>
+    <p>🕒 Jam Buka: 06.00 Pagi</p>
+    <p>📞 Kontak: (6285342775090)</p>
+
+    <div class="map-box">
+      <iframe 
+        src="https://maps.google.com/maps?q=bulukumpa%20bulukumba&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Tombol WhatsApp -->
+  <a href="https://wa.me/6281234567890" class="wa-btn" target="_blank">
+    Chat WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
